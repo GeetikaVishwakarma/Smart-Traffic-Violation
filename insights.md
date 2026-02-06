@@ -1,0 +1,4 @@
+- Ring Road has highest violations
+- Speeding is most common offense
+- Repeat offenders pay higher fines
+- Fine-based risk classification improves monitoring
